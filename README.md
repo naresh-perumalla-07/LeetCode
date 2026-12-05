@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0001-two-sum) |
+| [0012-integer-to-roman](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0036-valid-sudoku) |
 | [0349-intersection-of-two-arrays](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0022-generate-parentheses) |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0070-climbing-stairs) |
 | [0343-integer-break](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0343-integer-break) |
