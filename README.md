@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0310-minimum-height-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1020-number-of-enclaves](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1254-number-of-closed-islands) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0301-remove-invalid-parentheses) |
 | [0310-minimum-height-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [0994-rotting-oranges](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1202-smallest-string-with-swaps) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0310-minimum-height-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1361-validate-binary-tree-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1361-validate-binary-tree-nodes) |
 | [2374-node-with-highest-edge-score](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2374-node-with-highest-edge-score) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -416,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1882-process-tasks-using-servers](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1882-process-tasks-using-servers) |
@@ -534,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/naresh-perumalla-07/LeetCode/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Database
 |  |
@@ -662,4 +667,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1201-ugly-number-iii) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
