@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1361-validate-binary-tree-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1361-validate-binary-tree-nodes) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [2374-node-with-highest-edge-score](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2374-node-with-highest-edge-score) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2685-count-the-number-of-complete-components) |
@@ -671,4 +672,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->
