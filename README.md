@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0022-generate-parentheses) |
 | [0062-unique-paths](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0198-house-robber](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0338-counting-bits) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0043-multiply-strings) |
 | [0062-unique-paths](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0343-integer-break](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0343-integer-break) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -424,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0114-flatten-binary-tree-to-linked-list) |
@@ -722,4 +726,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/naresh-perumalla-07/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0096-unique-binary-search-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0096-unique-binary-search-trees) |
 <!---LeetCode Topics End-->
