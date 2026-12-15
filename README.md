@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0475-heaters) |
+| [0494-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0494-target-sum) |
 | [0496-next-greater-element-i](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0654-maximum-binary-tree](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0654-maximum-binary-tree) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0338-counting-bits) |
 | [0343-integer-break](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0343-integer-break) |
+| [0494-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0494-target-sum) |
 | [0877-stone-game](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0877-stone-game) |
 | [1340-jump-game-v](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1340-jump-game-v) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -715,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0022-generate-parentheses) |
 | [0257-binary-tree-paths](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0494-target-sum) |
 ## String Matching
 |  |
 | ------- |
@@ -794,4 +797,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
