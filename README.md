@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1992-find-all-groups-of-farmland](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2256-minimum-average-difference](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2256-minimum-average-difference) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2295-replace-elements-in-an-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2374-node-with-highest-edge-score](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2374-node-with-highest-edge-score) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1927-sum-game) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0743-network-delay-time) |
 | [1361-validate-binary-tree-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1361-validate-binary-tree-nodes) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 | [2374-node-with-highest-edge-score](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2374-node-with-highest-edge-score) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -738,6 +742,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0310-minimum-height-trees) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Design
 |  |
@@ -773,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph](https://github.com/naresh-perumalla-07/LeetCode/tree/master/2192-all-ancestors-of-a-node-in-a-directed-acyclic-graph) |
 ## Doubly-Linked List
 |  |
