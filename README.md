@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0888-fair-candy-swap) |
 | [0912-sort-an-array](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0912-sort-an-array) |
+| [0946-validate-stack-sequences](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [0994-rotting-oranges](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1020-number-of-enclaves](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1020-number-of-enclaves) |
@@ -571,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0043-multiply-strings) |
+| [0946-validate-stack-sequences](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1006-clumsy-factorial](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1260-shift-2d-grid](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
@@ -635,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0654-maximum-binary-tree](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0856-score-of-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0856-score-of-parentheses) |
+| [0946-validate-stack-sequences](https://github.com/naresh-perumalla-07/LeetCode/tree/master/0946-validate-stack-sequences) |
 | [1006-clumsy-factorial](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1006-clumsy-factorial) |
 | [1019-next-greater-node-in-linked-list](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1019-next-greater-node-in-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/naresh-perumalla-07/LeetCode/tree/master/1021-remove-outermost-parentheses) |
